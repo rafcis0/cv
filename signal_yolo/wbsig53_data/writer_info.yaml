@@ -1,0 +1,5 @@
+root: /Users/rcisneros/cv/signal_yolo/wbsig53_data
+overwrite: true
+batch_size: 32
+num_workers: 0
+complete: true
